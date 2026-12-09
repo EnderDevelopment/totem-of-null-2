@@ -1,0 +1,9 @@
+{
+  "resource_pack_name": "nulltotem",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "null_totem": {
+      "textures": "textures/items/null_totem"
+    }
+  }
+}

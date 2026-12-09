@@ -1,0 +1,18 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "nulltotem:null",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/null"
+      },
+      "geometry": {
+        "default": "geometry.null"
+      },
+      "render_controllers": ["controller.render.default"]
+    }
+  }
+}

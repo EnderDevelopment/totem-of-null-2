@@ -1,0 +1,6 @@
+{
+  "item.nulltotem:null_totem.name": "Totem of Null",
+  "item.nulltotem:null_totem.desc": "Curse of Vanishing",
+  "item.nulltotem:null.name": "Null",
+  "entity.nulltotem:null.name": "Null"
+}

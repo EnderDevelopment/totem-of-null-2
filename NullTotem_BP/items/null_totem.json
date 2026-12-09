@@ -1,0 +1,16 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "nulltotem:null_totem",
+      "menu_category": { "category": "equipment" }
+    },
+    "components": {
+      "minecraft:icon": { "texture": "null_totem" },
+      "minecraft:glint": { "value": true },
+      "minecraft:max_stack_size": { "value": 1 },
+      "minecraft:display_name": { "value": "item.nulltotem:null_totem.name" },
+      "minecraft:hover_text_color": { "value": "dark_red" }
+    }
+  }
+}
